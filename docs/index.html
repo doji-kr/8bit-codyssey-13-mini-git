@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>doji — 8bit 개발자</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header id="top">
+    <nav class="nav wrap" aria-label="주 메뉴">
+      <a class="wordmark" href="#top" aria-label="doji 홈">doji<span>.</span></a>
+      <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">메뉴</button>
+      <ul id="nav-links">
+        <li><a href="#about">소개</a></li><li><a href="#skills">기술</a></li>
+        <li><a href="#projects">프로젝트</a></li><li><a href="#contact">연락</a></li>
+      </ul>
+      <button id="theme-toggle" type="button" aria-pressed="true">다크 모드</button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="role">인디 게임 개발자 · doji</p>
+        <h1 id="hero-title">게임을 만들고,<br>만든 과정을 <em>남깁니다.</em></h1>
+        <p>8bit는 직접 만든 게임을 플레이하고, 매뉴얼과 제작기를 읽는 웹 아케이드입니다.</p>
+        <a class="action" href="#projects">프로젝트 보기 ↘</a>
+      </div>
+      <img class="portrait" src="images/doji-profile.png" alt="doji의 GitHub 프로필 이미지" width="280" height="280">
+    </section>
+    <section id="about" class="section" data-reveal>
+      <h2>소개</h2>
+      <p>안녕하세요, doji입니다. 작은 게임과 그 게임이 돌아가는 환경을 만듭니다. 8bit에선 플레이 화면에 더해 조작법과 개발 기록도 한 타이틀 안에 모읍니다.</p>
+    </section>
+    <section id="skills" class="section" data-reveal>
+      <h2>기술</h2>
+      <ul class="skills">
+        <li><strong>인터페이스</strong><span>HTML · CSS · JavaScript</span></li>
+        <li><strong>게임 제작</strong><span>Godot · 웹 빌드</span></li>
+        <li><strong>서비스 개발</strong><span>Python · SQLite · Docker</span></li>
+      </ul>
+    </section>
+    <section id="projects" class="section" data-reveal>
+      <h2>프로젝트</h2>
+      <p id="project-status" role="status">프로젝트를 불러오는 중입니다…</p>
+      <button id="retry" type="button" hidden>다시 시도</button>
+      <div id="project-grid" aria-busy="true"></div>
+    </section>
+    <section id="contact" class="section contact" data-reveal>
+      <div>
+        <h2>연락</h2>
+        <p>프로젝트에 관한 공개 문의는 GitHub에서 남길 수 있습니다.</p>
+        <a href="https://github.com/doji-kr">GitHub 프로필 ↗</a>
+      </div>
+      <form id="contact-form" novalidate>
+        <label for="name">이름</label>
+        <input id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+        <span id="name-error" class="error"></span>
+        <label for="email">이메일</label>
+        <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+        <span id="email-error" class="error"></span>
+        <label for="message">메시지</label>
+        <textarea id="message" name="message" rows="4" maxlength="1000" required aria-describedby="message-error"></textarea>
+        <span id="message-error" class="error"></span>
+        <button type="submit">입력 확인</button>
+        <p id="contact-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap"><span>© doji · 8bit</span><a href="https://github.com/doji-kr">GitHub ↗</a></footer>
+  <button id="back-top" type="button" hidden>맨 위로 ↑</button>
+</body>
+</html>
